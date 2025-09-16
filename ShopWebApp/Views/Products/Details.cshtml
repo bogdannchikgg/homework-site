@@ -1,0 +1,12 @@
+@model ShopWebApp.Models.Product
+
+<h1>Product Details</h1>
+
+<div>
+    <h4>@Model.Name</h4>
+    <p>@Model.Description</p>
+    <p>Price: @Model.Price</p>
+    <img src="@Model.ImageUrl" width="200" />
+</div>
+
+<a asp-action="Index" class="btn btn-secondary">Back</a>
